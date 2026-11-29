@@ -1,0 +1,3 @@
+interface:
+  display_name: "Pytest Unit Tests"
+  short_description: "Help with Pytest Unit Tests tasks"

@@ -2,13 +2,13 @@
 class Solution:
     def searchInsert(self, nums: list[int], target: int) -> int:
         left = 0
-        right = len(nums) - 1
+        right = len(nums)
 
-        while left <= right:
+        while left < right:
             mid = (right - left) // 2 + left
 
             if nums[mid] >= target:
-                right = mid - 1
+                right = mid
             else:
                 left = mid + 1
 
